@@ -15,3 +15,8 @@ frontend/coverage/
 frontend/*.tsbuildinfo
 
 .vercel
+
+# Local agent files
+.kiro/
+.impeccable/
+AGENTS.md
